@@ -1,0 +1,249 @@
+
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="NetherSX2 APK Download, Guides & Android Setup"
+  description="Explore NetherSX2 APK downloads, installation tutorials, emulator settings, game compatibility and troubleshooting guides for Android."
+>
+  <section class="hero">
+    <div class="container hero-content">
+      <span class="eyebrow">ANDROID PS2 EMULATION RESOURCE</span>
+      <h1>Everything You Need to Know About <span>NetherSX2</span></h1>
+      <p>
+        Explore NetherSX2 builds, installation instructions, performance
+        settings, compatibility information and practical tutorials
+        to improve your PlayStation 2 emulation experience on Android.
+      </p>
+      <div class="hero-buttons">
+        <a href={`${import.meta.env.BASE_URL}download/`} class="btn primary">
+          Explore Downloads
+        </a>
+        <a href={`${import.meta.env.BASE_URL}installation/`} class="btn secondary">
+          Installation Guide
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container intro">
+    <h2>What Is NetherSX2?</h2>
+    <p>
+      NetherSX2 is a community-developed project based on AetherSX2,
+      designed to provide an enhanced PlayStation 2 emulation experience
+      on compatible Android devices. It provides users with an alternative
+      way to explore PS2 gaming on mobile hardware.
+    </p>
+    <p>
+      Whether you are installing NetherSX2 for the first time or looking
+      to improve performance, our guides help you understand its builds,
+      features, settings and common issues.
+    </p>
+  </section>
+
+  <section class="features">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">EXPLORE THE WEBSITE</span>
+        <h2>NetherSX2 Resources</h2>
+        <p>Find the information you need to get started.</p>
+      </div>
+
+      <div class="cards">
+        <a href={`${import.meta.env.BASE_URL}download/`} class="card">
+          <span class="card-icon">↓</span>
+          <h3>NetherSX2 Downloads</h3>
+          <p>Explore available builds, APK information and installation files.</p>
+          <span class="card-link">Explore downloads →</span>
+        </a>
+
+        <a href={`${import.meta.env.BASE_URL}installation/`} class="card">
+          <span class="card-icon">01</span>
+          <h3>Installation Guide</h3>
+          <p>Learn how to install and configure NetherSX2 on Android.</p>
+          <span class="card-link">Read tutorial →</span>
+        </a>
+
+        <a href={`${import.meta.env.BASE_URL}best-settings/`} class="card">
+          <span class="card-icon">⚙</span>
+          <h3>Best Settings</h3>
+          <p>Understand graphics, performance and emulator configuration.</p>
+          <span class="card-link">View settings →</span>
+        </a>
+
+        <a href={`${import.meta.env.BASE_URL}compatibility/`} class="card">
+          <span class="card-icon">✓</span>
+          <h3>Game Compatibility</h3>
+          <p>Learn about game compatibility and performance considerations.</p>
+          <span class="card-link">Explore compatibility →</span>
+        </a>
+
+        <a href={`${import.meta.env.BASE_URL}troubleshooting/`} class="card">
+          <span class="card-icon">⌕</span>
+          <h3>Troubleshooting</h3>
+          <p>Find solutions to common installation and emulator problems.</p>
+          <span class="card-link">Find solutions →</span>
+        </a>
+
+        <a href={`${import.meta.env.BASE_URL}multiplayer/`} class="card">
+          <span class="card-icon">↔</span>
+          <h3>Multiplayer Guide</h3>
+          <p>Explore multiplayer information and setup instructions.</p>
+          <span class="card-link">Read guide →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container disclaimer">
+    <h2>Independent NetherSX2 Information Resource</h2>
+    <p>
+      This website is an independent informational resource. It is not
+      affiliated with, endorsed by, or officially connected to NetherSX2
+      developers or the original AetherSX2 project.
+    </p>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero {
+    padding: 105px 0;
+    background:
+      radial-gradient(ellipse at 80% 20%, #4b2020 0%, transparent 45%),
+      #1e1e1e;
+    border-bottom: 1px solid #333;
+  }
+
+  .hero-content {
+    max-width: 850px;
+  }
+
+  .eyebrow {
+    color: #fd3c3b;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+  }
+
+  h1 {
+    max-width: 800px;
+    margin: 22px 0;
+    font-size: clamp(36px, 6vw, 62px);
+    line-height: 1.15;
+    letter-spacing: -1.8px;
+  }
+
+  h1 span { color: #fd3c3b; }
+
+  .hero p, .intro p {
+    color: #c5c5c5;
+    font-size: 17px;
+    max-width: 750px;
+  }
+
+  .hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 30px;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 6px;
+    font-weight: 700;
+  }
+
+  .primary {
+    background: #fd3c3b;
+    color: white;
+  }
+
+  .secondary {
+    border: 1px solid #777;
+    color: white;
+  }
+
+  .intro {
+    padding-top: 65px;
+    padding-bottom: 55px;
+  }
+
+  h2 { font-size: 30px; }
+
+  .features {
+    padding: 65px 0;
+    background: #181818;
+  }
+
+  .section-heading {
+    margin-bottom: 35px;
+  }
+
+  .section-heading p {
+    color: #aaa;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .card {
+    display: block;
+    padding: 25px;
+    background: #242424;
+    border: 1px solid #383838;
+    border-radius: 10px;
+    transition: border-color .2s, transform .2s;
+  }
+
+  .card:hover {
+    border-color: #fd3c3b;
+    transform: translateY(-3px);
+  }
+
+  .card-icon {
+    display: inline-grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    background: #4b2222;
+    color: #fd3c3b;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  .card h3 { font-size: 19px; }
+
+  .card p {
+    color: #aaa;
+    font-size: 14px;
+  }
+
+  .card-link {
+    color: #fd3c3b;
+    font-size: 14px;
+    font-weight: bold;
+  }
+
+  .disclaimer {
+    padding-top: 55px;
+    padding-bottom: 20px;
+  }
+
+  .disclaimer p {
+    color: #aaa;
+    font-size: 14px;
+  }
+
+  @media (max-width: 750px) {
+    .hero { padding: 70px 0; }
+    .cards { grid-template-columns: 1fr; }
+    h1 { letter-spacing: -1px; }
+  }
+</style>
