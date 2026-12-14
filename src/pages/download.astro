@@ -1,125 +1,129 @@
 
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL;
 ---
 
 <BaseLayout
-  title="NetherSX2 APK Download – Available Builds & Versions"
-  description="Explore NetherSX2 APK builds, version information, installation requirements and download guidance for Android devices."
+  title="NetherSX2 APK Download – Patch, Classic & Turnip"
+  description="Download NetherSX2 APK builds including Patch 2.2n, Classic 2.2n and Turnip v0.7. Find version details, device compatibility and installation guidance."
 >
-  <section class="page-hero">
+  <section class="hero">
     <div class="container">
-      <span class="eyebrow">NETHERSX2 DOWNLOADS</span>
-      <h1>Download NetherSX2 APK</h1>
-      <p>
-        Explore available NetherSX2 builds, version information,
-        device requirements and installation guidance.
-      </p>
+      <span class="eyebrow">NETHERSX2 APK DOWNLOADS</span>
+      <h1>Download <span>NetherSX2 APK</span></h1>
+      <p>Explore NetherSX2 Patch, Classic and Turnip builds. Compare versions, check device compatibility and download APK files from their linked GitHub release assets.</p>
     </div>
   </section>
 
-  <article class="container content">
+  <main class="container content">
+
     <div class="notice">
-      <strong>Before downloading:</strong>
-      Always verify the APK source, version information and file integrity.
-      Only download files from sources you trust.
+      <strong>Download safely:</strong> These APK links point to GitHub release assets. Check the project, version and file before installation. We do not host or modify these APK files.
     </div>
 
-    <h2>Available NetherSX2 Builds</h2>
-    <p>
-      NetherSX2 has different builds and variations. Check the version,
-      compatibility and installation requirements before choosing a build.
-    </p>
+    <h2>Available NetherSX2 APK Builds</h2>
+    <p>Choose the build that matches your Android device and requirements.</p>
 
-    <div class="build-card">
-      <div class="build-info">
-        <span class="version">STANDARD BUILD</span>
-        <h3>NetherSX2 v2.2n – Build 4248</h3>
-        <p>
-          Information about the standard NetherSX2 build, its features
-          and compatibility.
-        </p>
-      </div>
-      <div class="build-details">
-        <span>Android compatibility: Check build requirements</span>
-        <span>Version: 2.2n</span>
-        <span>Build: 4248</span>
-      </div>
-      <a class="download-btn" href="#download-sources">
-        View Download Sources
+    <div class="build">
+      <span class="tag">PATCH BUILD</span>
+      <h3>NetherSX2 v2.2n – Build 4248</h3>
+      <p>The Patch version based on the AetherSX2 4248 build. Suitable for users looking for the standard NetherSX2 patched edition.</p>
+      <ul>
+        <li>Version: 2.2n</li>
+        <li>Base build: 4248</li>
+        <li>Variant: Patch</li>
+        <li>Source: Trixarian GitHub</li>
+      </ul>
+      <a class="download" href="https://github.com/Trixarian/NetherSX2-patch/releases/download/2.2n/NetherSX2-v2.2n-4248.apk">
+        Download Patch 2.2n APK →
       </a>
     </div>
 
-    <div class="build-card">
-      <div class="build-info">
-        <span class="version">CLASSIC / TURNIP VARIANT</span>
-        <h3>NetherSX2 Classic v2.2n – Build 3668</h3>
-        <p>
-          A separate Classic variant with Turnip driver support
-          intended for compatible Snapdragon devices with Adreno GPUs.
-        </p>
-      </div>
-      <div class="build-details">
-        <span>Package: xyz.aethersx2.tturnip</span>
-        <span>Build: 3668</span>
-        <span>Android: 10 or newer</span>
-      </div>
-      <a class="download-btn" href="#download-sources">
-        View Download Sources
+    <div class="build">
+      <span class="tag">CLASSIC BUILD</span>
+      <h3>NetherSX2 Classic v2.2n – Build 3668</h3>
+      <p>The Classic variant based on AetherSX2 build 3668. It is a separate build from the 4248 Patch edition.</p>
+      <ul>
+        <li>Version: 2.2n</li>
+        <li>Base build: 3668</li>
+        <li>Variant: Classic</li>
+        <li>Source: Trixarian GitHub</li>
+      </ul>
+      <a class="download" href="https://github.com/Trixarian/NetherSX2-classic/releases/download/2.2n/NetherSX2-v2.2n-3668.apk">
+        Download Classic 2.2n APK →
       </a>
     </div>
 
-    <h2 id="download-sources">Download Sources</h2>
-    <p>
-      Add verified download links for each build here. Confirm the
-      publisher, version, package name and file integrity before
-      publishing any APK link.
-    </p>
-
-    <div class="notice warning">
-      Do not use unofficial or unverified APK mirrors. Never present
-      a download as official unless its source has been confirmed.
+    <div class="build">
+      <span class="tag">TURNIP EDITION</span>
+      <h3>NetherSX2 Turnip v0.7</h3>
+      <p>A separate variant with bundled Turnip graphics drivers, designed for compatible Qualcomm Snapdragon devices with Adreno GPUs.</p>
+      <ul>
+        <li>Version: 2.2n</li>
+        <li>Base build: 4248</li>
+        <li>Turnip driver: v0.7</li>
+        <li>Package: xyz.aethersx2.tturnip</li>
+        <li>Android: 10 or newer</li>
+      </ul>
+      <a class="download" href="https://github.com/nckstwrt/NetherSX2-Turnip/releases/download/v0.7/NetherSX2-v2.2n-4248-Turnip-v0.7.apk">
+        Download Turnip v0.7 APK →
+      </a>
+      <p class="warning">Important: Turnip is intended for Snapdragon devices with Adreno GPUs. It is not a universal graphics-driver solution.</p>
     </div>
 
-    <h2>System Requirements</h2>
-    <ul>
-      <li>Compatible Android device.</li>
-      <li>Android version supported by the selected build.</li>
-      <li>Suitable processor and graphics hardware.</li>
-      <li>PlayStation 2 BIOS obtained legally from your own console.</li>
-      <li>Legally obtained game files.</li>
-    </ul>
+    <h2>Which NetherSX2 Version Should You Download?</h2>
+    <div class="comparison">
+      <div>
+        <h3>Patch 2.2n</h3>
+        <p>Choose this if you want the standard 4248-based Patch edition.</p>
+      </div>
+      <div>
+        <h3>Classic 2.2n</h3>
+        <p>Choose this if you specifically need the 3668-based Classic edition.</p>
+      </div>
+      <div>
+        <h3>Turnip v0.7</h3>
+        <p>Consider this for compatible Snapdragon and Adreno hardware.</p>
+      </div>
+    </div>
 
-    <h2>How to Install NetherSX2</h2>
-    <p>
-      After obtaining a compatible APK, follow our step-by-step
-      installation instructions.
-    </p>
-    <a class="text-link" href={`${import.meta.env.BASE_URL}installation/`}>
-      Read the NetherSX2 installation guide →
+    <h2>NetherSX2 Installation Guide</h2>
+    <p>After downloading your selected APK, follow our installation instructions.</p>
+    <a class="text-link" href={`${base}installation/`}>
+      How to install NetherSX2 on Android →
     </a>
 
     <h2>Frequently Asked Questions</h2>
 
     <details>
-      <summary>Is NetherSX2 free?</summary>
-      <p>NetherSX2 is distributed as a free community-developed project. Verify the source of any APK you download.</p>
+      <summary>What is the latest NetherSX2 Patch build listed here?</summary>
+      <p>This page lists Patch 2.2n based on build 4248. Check the linked GitHub project for newer releases.</p>
     </details>
 
     <details>
-      <summary>What is the difference between standard and Classic builds?</summary>
-      <p>They are different build variants. Check their release notes and compatibility before installation.</p>
+      <summary>What is the difference between Patch and Classic?</summary>
+      <p>Patch uses the 4248 base, while Classic uses the 3668 base. They are separate build variants.</p>
     </details>
 
     <details>
-      <summary>Can NetherSX2 run on every Android device?</summary>
-      <p>No. Performance and compatibility depend on the device hardware, Android version and game.</p>
+      <summary>Can I install NetherSX2 Turnip on any Android phone?</summary>
+      <p>No. The Turnip edition is designed for compatible Qualcomm Snapdragon processors with Adreno graphics.</p>
     </details>
-  </article>
+
+    <details>
+      <summary>Are these APK files hosted on this website?</summary>
+      <p>No. Download links direct visitors to GitHub release assets. This website does not host or modify the APK files.</p>
+    </details>
+
+    <h2>Important Legal Information</h2>
+    <p>NetherSX2 is an independent community project. This website is not affiliated with or endorsed by its developers. Users should obtain PlayStation 2 BIOS files and game images from sources they are legally authorized to use.</p>
+
+  </main>
 </BaseLayout>
 
 <style>
-  .page-hero {
+  .hero {
     padding: 65px 0;
     background: #252020;
     border-bottom: 1px solid #383838;
@@ -130,19 +134,17 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     margin: auto;
   }
 
-  .eyebrow, .version {
+  .eyebrow, .tag {
     color: #fd3c3b;
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 1.5px;
   }
 
-  h1 {
-    font-size: clamp(34px, 5vw, 48px);
-    margin: 15px 0;
-  }
+  h1 { font-size: clamp(34px, 5vw, 48px); }
+  h1 span { color: #fd3c3b; }
 
-  .page-hero p, .content p {
+  .hero p, .content p {
     color: #c5c5c5;
     line-height: 1.8;
   }
@@ -154,55 +156,61 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
   .notice {
     padding: 18px;
-    background: #282828;
+    background: #292929;
     border-left: 4px solid #fd3c3b;
     border-radius: 5px;
     margin-bottom: 35px;
-    line-height: 1.7;
   }
 
-  .warning {
-    border-left-color: #e0a33a;
-  }
-
-  .build-card {
-    padding: 25px;
-    margin: 25px 0;
+  .build {
     background: #252525;
     border: 1px solid #414141;
+    padding: 25px;
+    margin: 22px 0;
     border-radius: 9px;
   }
 
-  .build-card h3 {
-    font-size: 23px;
-    margin: 10px 0;
-  }
+  .build h3 { font-size: 23px; margin: 10px 0; }
 
-  .build-details {
-    display: grid;
-    gap: 8px;
-    margin: 20px 0;
+  .build ul { padding-left: 20px; }
+
+  .build li {
     color: #ccc;
-    font-size: 14px;
+    margin: 8px 0;
   }
 
-  .download-btn {
+  .download {
     display: inline-block;
     padding: 12px 20px;
+    margin-top: 10px;
     background: #fd3c3b;
     color: white;
     font-weight: bold;
     border-radius: 5px;
   }
 
+  .download:hover { background: #b82b2b; }
+
+  .warning { color: #e6b85c !important; font-size: 13px; }
+
+  .comparison {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+  }
+
+  .comparison > div {
+    padding: 18px;
+    background: #252525;
+    border: 1px solid #383838;
+    border-radius: 7px;
+  }
+
+  .comparison h3 { font-size: 17px; }
+
   .text-link {
     color: #fd3c3b;
     font-weight: bold;
-  }
-
-  li {
-    margin-bottom: 10px;
-    color: #ccc;
   }
 
   details {
@@ -213,8 +221,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     border-radius: 6px;
   }
 
-  summary {
-    cursor: pointer;
-    font-weight: bold;
+  summary { cursor: pointer; font-weight: bold; }
+
+  @media (max-width: 700px) {
+    .comparison { grid-template-columns: 1fr; }
   }
 </style>
